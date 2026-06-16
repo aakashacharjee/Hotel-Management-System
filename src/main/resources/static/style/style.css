@@ -1,0 +1,36 @@
+/* custom-dark-mode.css */
+
+/* Dark Mode Styles */
+:root[data-bs-theme="dark"] {
+    --bs-body-bg: #1a1a1a; /* Darker grey for background */
+    --bs-body-color: #e0e0e0; /* Light grey for text */
+    --bs-card-bg: #2a2a2a; /* Darker grey for cards */
+    --bs-card-border-color: #333333; /* Dark grey border for cards */
+    --bs-btn-primary-bg: #444444; /* Dark grey for buttons */
+    --bs-btn-primary-border-color: #555555; /* Slightly lighter grey for button borders */
+    --bs-navbar-bg: #1a1a1a; /* Dark grey for navbar */
+    --bs-navbar-color: #e0e0e0; /* Light grey for navbar text */
+}
+
+/* Additional Styles for Both Light and Dark Modes */
+.table-center td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Dark Mode Specific Styles */
+:root[data-bs-theme="dark"] .table-center td {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+
+:root[data-bs-theme="dark"] .navbar {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
